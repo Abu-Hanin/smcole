@@ -4549,7 +4549,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <script>window.supabase || document.write('<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
 <script>
 const APP_VERSION = '2026.10.10.1';
-const SITE_BUILD = '113'; // ⚠️ لازم يساوي الرقم اللي في version.json — بيتغيّروا مع بعض في كل تحديث
+const SITE_BUILD = '114'; // ⚠️ لازم يساوي الرقم اللي في version.json — بيتغيّروا مع بعض في كل تحديث
 
 const SUPABASE_URL = 'https://bqiryyoanqleobzlztbl.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_448IML0Iapk-ujEb9N0Vyg_QZrt8PGA';
@@ -5514,6 +5514,13 @@ if (list) list.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }, 120);
 };
 window.__svcPlatformFilter = 'facebook';
+// 🔁 لما العميل يرجع للتطبيق/الصفحة: الموبايل ساعات بيمسح رسمة لوجوهات المنصات المتحركة ومبيرسمهاش تاني → نعيد رسمها (من غير أي تغيير في الشكل)
+(function () {
+const repaint = () => { const w = document.querySelector('#servicesPage .platform-icons'); if (!w) return; w.style.display = 'none'; void w.offsetHeight; w.style.display = ''; };
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') setTimeout(repaint, 60); });
+window.addEventListener('pageshow', (e) => { if (e.persisted) setTimeout(repaint, 60); });
+window.addEventListener('focus', () => setTimeout(repaint, 60));
+})();
 window.__setPlatformFilter = function(p) {
 window.__svcPlatformFilter = p || 'facebook'; p = window.__svcPlatformFilter;
 document.querySelectorAll('#servicesPage .icon-circle').forEach(ic => ic.classList.toggle('active', ic.getAttribute('data-target') === p));

@@ -4549,7 +4549,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <script>window.supabase || document.write('<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
 <script>
 const APP_VERSION = '2026.10.10.1';
-const SITE_BUILD = '112'; // ⚠️ لازم يساوي الرقم اللي في version.json — بيتغيّروا مع بعض في كل تحديث
+const SITE_BUILD = '113'; // ⚠️ لازم يساوي الرقم اللي في version.json — بيتغيّروا مع بعض في كل تحديث
 
 const SUPABASE_URL = 'https://bqiryyoanqleobzlztbl.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_448IML0Iapk-ujEb9N0Vyg_QZrt8PGA';
@@ -5983,7 +5983,7 @@ const items = fast.map(x => x.s);
 window.__fastCat = { key: 'fast:' + svcPlatformFilter, name: 'خدمات سريعة', platform: svcPlatformFilter, items, minPrice: Math.min.apply(null, items.map(s => Number(s.pricePerThousand) || 0)) };
 html += '<div class="cat-folder cat-fast' + (openCatKey === window.__fastCat.key ? ' open' : '') + '" data-key="' + escT(window.__fastCat.key) + '" style="--pc:' + (PLATFORM_BRAND[svcPlatformFilter] || '#A855F7') + '">' +
 '<button type="button" class="cat-head"><span class="cat-ico"><i class="' + (PLATFORM_FA[svcPlatformFilter] || 'fas fa-bolt') + '"></i></span>' +
-'<span class="cat-info"><b>⚡ خدمات سريعة — ' + escT(PLATFORM_LABEL[svcPlatformFilter] || '') + '</b><small>' + items.length + ' خدمة اتنفذت في يوم أو أقل · من الأسرع للأبطأ</small></span>' +
+'<span class="cat-info"><b>⚡ خدمات سريعة ' + escT(PLATFORM_LABEL[svcPlatformFilter] || '') + '</b><small>' + items.length + ' خدمة اتنفذت في يوم أو أقل · من الأسرع للأبطأ</small></span>' +
 '<span class="cat-fast-tag"><i class="fas fa-bolt"></i> سريعة</span>' +
 '<i class="fas fa-chevron-down cat-arrow"></i></button><div class="cat-body"></div></div>';
 }

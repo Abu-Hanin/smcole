@@ -490,6 +490,8 @@ button { background: none; border: none; font-family: inherit; cursor: pointer; 
 /* 💳 كاشير */
 .psc-logo.kashier { background:linear-gradient(135deg,#0EA5E9 0%,#1D4ED8 100%); color:#fff; font-size:1.05rem; }
 .psc-logo.cm-logo, .deposit-brand-logo.cm-logo { background:#0B0B0F !important; color:#fff !important; display:flex; align-items:center; justify-content:center; border:1px solid rgba(255,255,255,0.12); }
+.psc-logo.arab-logo, .deposit-brand-logo.arab-logo { background:linear-gradient(135deg,#1FD69A 0%,#0C9466 55%,#05593D 100%) !important; display:flex; align-items:center; justify-content:center; }
+.psc-logo.arab-logo svg, .deposit-brand-logo.arab-logo svg { width:80%; height:80%; filter:drop-shadow(0 3px 6px rgba(0,0,0,0.28)); }
 .psc-logo.cm-logo svg { width:58%; height:58%; } .deposit-brand-logo.cm-logo svg { width:56%; height:56%; }
 .payment-selector-card.kashier-card { border-color:rgba(56,189,248,.45); background:linear-gradient(135deg,#0B1830,#0E0919); }
 .kashier-badges { display:flex; gap:5px; flex-wrap:wrap; margin-top:6px; }
@@ -2536,7 +2538,10 @@ transform: translateZ(40px) rotateX(10deg); animation: logoTilt 6s ease-in-out i
 .pay-mark.pm-binance { background: radial-gradient(circle at 30% 25%, #2B2F36, #12161C 70%) !important; box-shadow: 0 10px 24px rgba(240,185,11,0.25), inset 0 0 0 1.5px rgba(240,185,11,0.55) !important; }
 .pay-mark.pm-usdt { background: linear-gradient(135deg, #34C79A, #26A17B 55%, #157357) !important; }
 .pay-mark.pm-instapay { background: linear-gradient(135deg, #7B3FC4, #4A1A86 60%, #2E0E5C) !important; }
-.pay-mark.pm-redot { background: linear-gradient(135deg, #FF4D4D, #E5222A 55%, #9B0D12) !important; }
+.pay-mark.pm-redot { background: #E41E3A !important; }
+.pay-mark.pm-binance { background: #0D0F12 !important; box-shadow: 0 10px 24px rgba(0,0,0,0.35) !important; }
+.pay-mark.pm-redot svg, .pay-mark.pm-binance svg { width: 100%; height: 100%; filter: none; }
+.pay-mark.pm-redot::before, .pay-mark.pm-binance::before { display: none; }
 .deposit-brand-logo.pay-mark { width: 58px; height: 58px; border-radius: 17px; box-shadow: 0 10px 24px rgba(0,0,0,0.35); }
 .deposit-brand-header { align-items: center; }
 /* صفحة طرق الدفع: الكروت بتطفو والوجو بيلف 3D بهدوء (على الكمبيوتر والموبايل) */
@@ -3407,6 +3412,13 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div class="psc-arrow"><i class="fas fa-chevron-left"></i></div>
 </div>
 
+<!-- 🪙 العملات الرقمية عن طريق Cryptomus (بتظهر بس لما الأدمن يفتحها والمفاتيح موجودة) -->
+<div class="payment-selector-card" id="cmCard" data-pay="cryptomus" style="display:none;">
+<div class="psc-logo cm-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 54 18.5v27L32 58 10 45.5v-27z" fill="#fff"/><path d="M32 30.5 54 18.5M32 30.5v27.5M32 30.5 10 18.5" stroke="#0B0B0F" stroke-width="4.5" stroke-linejoin="round" fill="none"/></svg></div>
+<div class="psc-info"><h3>العملات الرقمية <span class="bn-auto-pill"><i class="fas fa-bolt"></i> تلقائي</span></h3><p>ادفع بـ USDT أو بيتكوين أو أي عملة رقمية — والرصيد بيتضاف تلقائي</p></div>
+<div class="psc-arrow"><i class="fas fa-chevron-left"></i></div>
+</div>
+
 <div class="payment-selector-card kashier-card" id="kashierCard" data-pay="kashier" style="display:none;">
 <div class="psc-logo kashier"><i class="fas fa-credit-card"></i></div>
 <div class="psc-info"><h3>فيزا / ماستركارد / ميزة <span class="bn-auto-pill"><i class="fas fa-bolt"></i> تلقائي</span></h3><p>ادفع بالكارت أو المحفظة — الرصيد بيتضاف تلقائياً في ثواني</p><div class="kashier-badges"><span>VISA</span><span>Mastercard</span><span>Meeza</span><span>محافظ</span></div></div>
@@ -3417,20 +3429,6 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div class="payment-selector-card kashier-card" id="visaCard" data-pay="visa">
 <div class="psc-logo kashier"><i class="fas fa-credit-card"></i></div>
 <div class="psc-info"><h3>فيزا / ماستركارد</h3><p>اكتب المبلغ وهيوصلك رابط دفع آمن في رسائل الدعم</p><div class="kashier-badges"><span>فيزا</span><span>ماستركارد</span></div></div>
-<div class="psc-arrow"><i class="fas fa-chevron-left"></i></div>
-</div>
-
-<!-- 🌍 تحويل من الدول العربية على فودافون كاش (يدوي من الدعم) -->
-<div class="payment-selector-card kashier-card" id="arabCard" data-pay="arab">
-<div class="psc-logo kashier"><i class="fas fa-earth-africa"></i></div>
-<div class="psc-info"><h3>تحويل من الدول العربية</h3><p>حوّل على فودافون كاش من بلدك — اكتب المبلغ وكمّل مع الدعم الفني</p><div class="kashier-badges"><span>السعودية</span><span>الكويت</span><span>قطر</span><span>البحرين</span><span>عمان</span><span>الأردن</span></div></div>
-<div class="psc-arrow"><i class="fas fa-chevron-left"></i></div>
-</div>
-
-<!-- 🪙 العملات الرقمية عن طريق Cryptomus (بتظهر بس لما الأدمن يفتحها والمفاتيح موجودة) -->
-<div class="payment-selector-card" id="cmCard" data-pay="cryptomus" style="display:none;">
-<div class="psc-logo cm-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 54 18.5v27L32 58 10 45.5v-27z" fill="#fff"/><path d="M32 30.5 54 18.5M32 30.5v27.5M32 30.5 10 18.5" stroke="#0B0B0F" stroke-width="4.5" stroke-linejoin="round" fill="none"/></svg></div>
-<div class="psc-info"><h3>العملات الرقمية <span class="bn-auto-pill"><i class="fas fa-bolt"></i> تلقائي</span></h3><p>ادفع بـ USDT أو بيتكوين أو أي عملة رقمية — والرصيد بيتضاف تلقائي</p></div>
 <div class="psc-arrow"><i class="fas fa-chevron-left"></i></div>
 </div>
 
@@ -3449,6 +3447,13 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <span class="psc-logo-text">RP</span>
 </div>
 <div class="psc-info"><h3>ريدوت باي</h3><p>الدفع عبر منصة ريدوت باي العالمية</p></div>
+<div class="psc-arrow"><i class="fas fa-chevron-left"></i></div>
+</div>
+
+<!-- 🌍 تحويل من الدول العربية على فودافون كاش (يدوي من الدعم) -->
+<div class="payment-selector-card kashier-card" id="arabCard" data-pay="arab">
+<div class="psc-logo arab-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="28" cy="28" r="17"/><ellipse cx="28" cy="28" rx="7.5" ry="17"/><path d="M11 28h34M14 19.5h28M14 36.5h28"/></g><circle cx="46" cy="46" r="12.5" fill="#fff" stroke="#0A7A54" stroke-width="2.5"/><g fill="none" stroke="#0C9466" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M40 42.5h11.5M48.5 39.5l3 3-3 3"/><path d="M52 49.5H40.5M43.5 46.5l-3 3 3 3"/></g></svg></div>
+<div class="psc-info"><h3>تحويل من الدول العربية</h3><p>حوّل على فودافون كاش من بلدك — اكتب المبلغ وكمّل مع الدعم الفني</p><div class="kashier-badges"><span>السعودية</span><span>الكويت</span><span>قطر</span><span>البحرين</span><span>عمان</span><span>الأردن</span></div></div>
 <div class="psc-arrow"><i class="fas fa-chevron-left"></i></div>
 </div>
 </div>
@@ -3599,7 +3604,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <b>محافظ الكاش</b><small>فودافون · اتصالات · أورنج · وي</small><em><i class="fas fa-bolt"></i> تحويل فوري</em>
 </button>
 <button type="button" class="pay-card3d" data-goto="payment" style="--c1:#7B3FC4;--c2:#3B1259">
-<span class="pc3-logo"><img data-pay-logo="instapay" alt="" hidden><i class="fas fa-building-columns"></i></span>
+<span class="pc3-logo ipa-logo"><img src="/instapay-logo.png" alt="InstaPay" width="56" height="56" decoding="async" loading="lazy"></span>
 <b>إنستا باي</b><small>من أي حساب بنكي في مصر</small><em><i class="fas fa-bolt"></i> تحويل فوري</em>
 </button>
 <button type="button" class="pay-card3d" data-goto="payment" style="--c1:#F0B90B;--c2:#9A7400">
@@ -4055,7 +4060,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div id="depositArabView" style="display:none;">
 <div class="deposit-info">
 <div class="deposit-brand-header">
-<div class="deposit-brand-logo kashier-logo"><i class="fas fa-earth-africa"></i></div>
+<div class="deposit-brand-logo arab-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="28" cy="28" r="17"/><ellipse cx="28" cy="28" rx="7.5" ry="17"/><path d="M11 28h34M14 19.5h28M14 36.5h28"/></g><circle cx="46" cy="46" r="12.5" fill="#fff" stroke="#0A7A54" stroke-width="2.5"/><g fill="none" stroke="#0C9466" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M40 42.5h11.5M48.5 39.5l3 3-3 3"/><path d="M52 49.5H40.5M43.5 46.5l-3 3 3 3"/></g></svg></div>
 <div class="deposit-brand-title"><h2>تحويل من الدول العربية</h2><p>حوّل من بلدك على محفظة فودافون كاش في مصر</p></div>
 </div>
 <p>رقم محفظة فودافون كاش اللي هتحوّل عليه:</p>
@@ -4549,7 +4554,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <script>window.supabase || document.write('<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
 <script>
 const APP_VERSION = '2026.10.10.1';
-const SITE_BUILD = '114'; // ⚠️ لازم يساوي الرقم اللي في version.json — بيتغيّروا مع بعض في كل تحديث
+const SITE_BUILD = '115'; // ⚠️ لازم يساوي الرقم اللي في version.json — بيتغيّروا مع بعض في كل تحديث
 
 const SUPABASE_URL = 'https://bqiryyoanqleobzlztbl.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_448IML0Iapk-ujEb9N0Vyg_QZrt8PGA';
@@ -4822,10 +4827,10 @@ window.applySiteNameToAll = applySiteNameToAll;
 // 💳 لوجوهات طرق الدفع بألوان كل منصة (SVG حاد على أي شاشة) — نفس اللوجو في الرئيسية وصفحة الدفع وصفحة الإيداع
 const PAY_MARK = {
 vodafone: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="21" fill="#fff"/><path d="M35.6 15.6c-8.9 1.1-14.6 8-14.6 16.4 0 7.3 5.5 12.6 12 12.6 5.8 0 10.2-4.4 10.2-9.9 0-6.4-5.1-9.3-9.5-9.2-.2-4.8 3.1-8.5 6.9-9.9-1.5-.2-3.3-.2-5 0z" fill="#E60000"/></svg>',
-binance: '<svg viewBox="0 0 64 64" aria-hidden="true"><g fill="#F0B90B"><path d="M32 23.2l-5.6 5.6-3.3-3.3L32 16.6l8.9 8.9-3.3 3.3z"/><path d="M32 40.8l5.6-5.6 3.3 3.3L32 47.4l-8.9-8.9 3.3-3.3z"/><path d="M14.6 32l3.3-3.3 3.3 3.3-3.3 3.3z"/><path d="M42.8 32l3.3-3.3 3.3 3.3-3.3 3.3z"/><path d="M32 28.6l3.4 3.4-3.4 3.4-3.4-3.4z"/></g></svg>',
+binance: '<svg viewBox="0 0 600 600" aria-hidden="true"><g fill="#F3C52A"><path d="M300 70L440 213 390 262 300 175 210 262 160 213z"/><path d="M300 530L440 387 390 338 300 425 210 338 160 387z"/><path d="M70 300L122 248 174 300 122 352z"/><path d="M248 300L300 248 352 300 300 352z"/><path d="M426 300L478 248 530 300 478 352z"/></g></svg>',
 usdt: '<svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" d="M17 16h30v8.2H36.3v4.9c7.9.4 13.7 2.1 13.7 4.2s-5.8 3.8-13.7 4.2V50h-8.6V37.5C19.8 37.1 14 35.4 14 33.3s5.8-3.8 13.7-4.2v-4.9H17z"/><ellipse cx="32" cy="33.3" rx="13.6" ry="2.4" fill="none" stroke="#1B8A66" stroke-width="1.6"/></svg>',
 instapay: '<svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" d="M37.5 9 17 36.5h12.8L25.5 55 47 27.2H34.2z"/><circle cx="48.5" cy="15.5" r="5.5" fill="#FF8A00"/></svg>',
-redot: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="29" cy="31" r="14.5" fill="none" stroke="#fff" stroke-width="7.5"/><circle cx="46.5" cy="45.5" r="6.5" fill="#fff"/></svg>'
+redot: '<svg viewBox="0 0 512 512" aria-hidden="true"><path fill="#fff" fill-rule="evenodd" d="M75 437V257A188 188 0 1 1 263 445H83Q75 445 75 437ZM157 445V257A106 106 0 1 1 263 363H218V445ZM218 302V257A45 45 0 1 1 263 302Z"/></svg>'
 };
 window.PAY_MARK = PAY_MARK;
 function applyPaymentLogos() {

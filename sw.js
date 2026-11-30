@@ -10,7 +10,7 @@ const urlsToCache = [
   '/app2-d9ef7601ce.js',
   '/app3-1eed43f7ac.js',
   '/app4-761f655202.js',
-  '/app5-ef063095cc.js'
+  '/app5-3dcb5402d9.js'
 ];
 const ICON = '/app-icon-192.png';
 

@@ -1,18 +1,18 @@
-const CACHE_NAME = 'smcole-v122'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
+const CACHE_NAME = 'smcole-v123'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
 const urlsToCache = [
   '/',
   '/index.html',
   '/app-icon-192.png',
   '/app-icon-512.png',
   '/instapay-logo.png',
-  '/app-7dd486968a.css',
-  '/app1-09add03c9c.js',
+  '/app-27e63e410d.css',
+  '/app1-3f59c9fcfa.js',
   '/app2-1d87397baf.js',
-  '/app3-96d033f9a9.js',
+  '/app3-ccc3359b6b.js',
   '/app4-3d0883e5e3.js',
   '/app5-13ebe74b16.js',
   '/pagesA-9a20741904.js',
-  '/pagesB-917b335f72.js'
+  '/pagesB-14f6f28117.js'
 ];
 const ICON = '/app-icon-192.png';
 

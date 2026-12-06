@@ -122,7 +122,7 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 <link rel="preconnect" href="https://bqiryyoanqleobzlztbl.supabase.co" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link rel="stylesheet" href="/app-27e63e410d.css">
+<link rel="stylesheet" href="/app-3257cb8821.css">
 </head>
 <body class="is-guest">
 <script>
@@ -319,12 +319,12 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <!-- ============ TOP BAR ============ -->
 <header class="sm-topbar" id="smTopbar">
 <div class="sm-topbar-inner">
-<div class="menu-button" id="menuButton" aria-label="القائمة"><span></span><span></span><span></span></div>
-<a class="sm-brand" id="smBrandLink" href="/"><span class="sm-brand-mark site-logo"><img src="/app-icon-192.png" alt="SMCOLE" width="38" height="38"></span><span class="sm-brand-name" data-site-name>SMCOLE</span></a>
+<div class="menu-button" id="menuButton" role="button" aria-label="القائمة"><span></span><span></span><span></span></div>
+<a class="sm-brand" id="smBrandLink" href="/"><span class="sm-brand-mark site-logo"><img src="/app-icon-160.webp" alt="" width="38" height="38"></span><span class="sm-brand-name" data-site-name>SMCOLE</span></a>
 <div class="sm-topbar-actions">
-<button type="button" class="sm-top-login guest-only" data-auth-open="login"><i class="fas fa-right-to-bracket"></i><span> تسجيل الدخول</span></button>
-<button type="button" class="sm-top-cta guest-only" data-auth-open="register"><i class="fas fa-user-plus"></i><span> إنشاء حساب</span></button>
-<button type="button" class="sm-top-cta user-only" id="topServicesBtn"><i class="fas fa-rocket"></i><span> اطلب الآن</span></button>
+<button type="button" class="sm-top-login guest-only" data-auth-open="login" aria-label="تسجيل الدخول"><i class="fas fa-right-to-bracket"></i><span> تسجيل الدخول</span></button>
+<button type="button" class="sm-top-cta guest-only" data-auth-open="register" aria-label="إنشاء حساب"><i class="fas fa-user-plus"></i><span> إنشاء حساب</span></button>
+<button type="button" class="sm-top-cta user-only" id="topServicesBtn" aria-label="اطلب الآن"><i class="fas fa-rocket"></i><span> اطلب الآن</span></button>
 <button type="button" class="share-btn" id="shareSiteBtn" aria-label="مشاركة الموقع" title="مشاركة الموقع"><i class="fas fa-share-nodes"></i></button>
 <button type="button" class="notif-bell user-only" id="notifBellBtn" aria-label="الإشعارات"><i class="fas fa-bell"></i><span class="notif-badge" id="notifBadge"></span></button>
 <div class="currency-circle" id="currencyCircle"><i class="fas fa-coins"></i></div>
@@ -332,8 +332,8 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 </div>
 </header>
 <div class="currency-dropdown" id="currencyDropdown">
-<a data-currency="USD"><i class="fas fa-dollar-sign"></i> USD</a>
-<a data-currency="EGP"><i class="fas fa-pound-sign"></i> EGP</a>
+<a data-currency="USD" role="button"><i class="fas fa-dollar-sign"></i> USD</a>
+<a data-currency="EGP" role="button"><i class="fas fa-pound-sign"></i> EGP</a>
 </div>
 
 <!-- ============ شريط وضع الصيانة ============ -->
@@ -405,7 +405,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 </div>
 
 <!-- ============ طلب تفعيل إشعارات الجهاز ============ -->
-<div class="push-prompt" id="pushPrompt" role="dialog" aria-live="polite">
+<div class="push-prompt" id="pushPrompt" role="dialog" aria-live="polite" aria-label="فعّل الإشعارات">
 <div class="pp-ico"><i class="fas fa-bell"></i></div>
 <div class="pp-txt"><b>فعّل الإشعارات 🔔</b><small>يوصلك تنبيه على موبايلك أول ما طلبك يتنفذ أو الإيداع يتأكد أو الدعم يرد عليك — حتى لو التطبيق مقفول</small></div>
 <div class="pp-btns"><button type="button" id="pushPromptYes" onclick="var b=document.getElementById('pushPrompt');b.classList.remove('show');b.classList.add('gone');try{localStorage.setItem('smcole_push_prompt',String(Date.now()+315360000000))}catch(e){}">تفعيل</button><button type="button" id="pushPromptLater" onclick="var b=document.getElementById('pushPrompt');b.classList.remove('show');b.classList.add('gone');">لاحقاً</button></div>
@@ -413,10 +413,10 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 </div>
 
 <!-- ============ إشعار تحميل التطبيق (3D) ============ -->
-<div class="app-prompt" id="appPrompt" role="dialog" aria-live="polite">
+<div class="app-prompt" id="appPrompt" role="dialog" aria-live="polite" aria-label="حمّل تطبيق SMCOLE">
 <button type="button" class="ap-close" id="appPromptClose" aria-label="إغلاق"><i class="fas fa-times"></i></button>
 <div class="ap-visual">
-<div class="ap-tile"><img src="/icon-192.png" alt="SMCOLE"><span class="ap-shine"></span></div>
+<div class="ap-tile"><img src="/icon-160.webp" alt="SMCOLE"><span class="ap-shine"></span></div>
 <i class="fab fa-facebook-f ap-orb o1"></i><i class="fab fa-instagram ap-orb o2"></i><i class="fab fa-tiktok ap-orb o3"></i><i class="fab fa-youtube ap-orb o4"></i><i class="fab fa-telegram ap-orb o5"></i>
 </div>
 <div class="ap-text"><b>حمّل تطبيق <span data-site-name>SMCOLE</span> 📲</b><small>اطلب أسرع، وتابع طلباتك، ويوصلك إشعار فوري بكل جديد — من غير ما تفتح المتصفح</small></div>
@@ -431,7 +431,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <span class="fab-tip">محتاج مساعدة؟ كلّمنا</span>
 </button>
 
-<script src="/pagesA-9a20741904.js"></script>
+<script src="/pagesA-9efb80e7bf.js"></script>
 
 <!-- ============ HOME (LANDING) ============ -->
 <main class="sm-home" id="mainContent">
@@ -442,7 +442,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div class="hero-inner">
 <div class="hero-text">
 <div class="hero-badge"><span class="dot"></span> <span data-site-name>SMCOLE</span> — لوحة SMM سريعة وبأرخص الأسعار</div>
-<div class="brand3d"><span class="brand-app3d" aria-hidden="true"><span class="ba-tile"><img src="/app-icon-512.png" alt="SMCOLE"><span class="ba-shine"></span></span></span><span class="hero-brand" data-site-name data-text="SMCOLE">SMCOLE</span></div>
+<div class="brand3d"><span class="brand-app3d" aria-hidden="true"><span class="ba-tile"><img src="/app-icon-320.webp" alt="SMCOLE"><span class="ba-shine"></span></span></span><span class="hero-brand" data-site-name data-text="SMCOLE">SMCOLE</span></div>
 <h1 class="hero-title"><span class="grad" id="siteDescriptionDisplay">افضل وارخص موقع تزويد متابعين ومشاهدات مصريين وعرب</span></h1>
 <p class="hero-desc">متابعين، لايكات، مشاهدات وتعليقات لفيسبوك وإنستجرام وتيك توك ويوتيوب وتليجرام وأكثر — تنفيذ سريع، ضمان حقيقي، ودعم فني متواجد 24 ساعة.</p>
 <div class="hero-cta-group">
@@ -559,7 +559,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <b>محافظ الكاش</b><small>فودافون · اتصالات · أورنج · وي</small><em><i class="fas fa-bolt"></i> تحويل فوري</em>
 </button>
 <button type="button" class="pay-card3d" data-goto="payment" style="--c1:#7B3FC4;--c2:#3B1259">
-<span class="pc3-logo ipa-logo"><img src="/instapay-logo.png" alt="InstaPay" width="56" height="56" decoding="async" loading="lazy"></span>
+<span class="pc3-logo ipa-logo"><img src="/instapay-logo.webp" alt="InstaPay" width="56" height="56" decoding="async" loading="lazy"></span>
 <b>إنستا باي</b><small>من أي حساب بنكي في مصر</small><em><i class="fas fa-bolt"></i> تحويل فوري</em>
 </button>
 <button type="button" class="pay-card3d" data-goto="payment" style="--c1:#F0B90B;--c2:#9A7400">
@@ -615,7 +615,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 </section>
 
 <footer class="sm-footer">
-<div class="sm-footer-brand"><span class="sm-brand-mark site-logo"><img src="/app-icon-192.png" alt="SMCOLE" width="38" height="38"></span> <span id="siteNameDisplay" data-site-name>SMCOLE</span></div>
+<div class="sm-footer-brand"><span class="sm-brand-mark site-logo"><img src="/app-icon-160.webp" alt="" width="38" height="38"></span> <span id="siteNameDisplay" data-site-name>SMCOLE</span></div>
 <div class="sm-footer-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsmcole.com%2F" target="_blank" rel="noopener" aria-label="شارك على فيسبوك"><i class="fab fa-facebook-f"></i></a><i class="fab fa-instagram"></i><i class="fab fa-tiktok"></i><a href="https://www.youtube.com/@sm-cole" target="_blank" rel="noopener" aria-label="قناة SMCOLE على يوتيوب"><i class="fab fa-youtube"></i></a><a href="https://t.me/share/url?url=https%3A%2F%2Fsmcole.com%2F" target="_blank" rel="noopener" aria-label="شارك على تليجرام"><i class="fab fa-telegram"></i></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsmcole.com%2F" target="_blank" rel="noopener" aria-label="شارك على إكس"><i class="fab fa-x-twitter"></i></a><i class="fab fa-snapchat"></i></div>
 <nav class="sm-footer-links" aria-label="خدماتنا">
 <a href="/facebook-followers.html">تزويد متابعين فيسبوك</a>
@@ -643,7 +643,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <a href="/social-media-services.html">خدمات السوشيال ميديا</a>
 </nav>
 <nav class="sm-footer-info" aria-label="معلومات">
-<h4>معلومات</h4>
+<div class="sfi-title" role="heading" aria-level="3">معلومات</div>
 <div class="sfi-links">
 <a href="/about.html">من نحن</a>
 <a href="/terms.html">شروط الاستخدام</a>
@@ -700,13 +700,13 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div id="sectionsContainer"></div>
 </div>
 </div>
-<script src="/pagesB-14f6f28117.js"></script>
+<script src="/pagesB-6638f1af50.js"></script>
 <script src="/lib-supabase.min.js"></script>
 <script>window.supabase || document.write('<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
 <script>window.supabase || document.write('<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
-<script src="/app1-a1abd344ac.js"></script>
+<script src="/app1-62c246fefe.js"></script>
 
-<script src="/app2-66658ad08c.js"></script>
+<script src="/app2-29676091fb.js"></script>
 <script src="/app3-916a783611.js"></script>
 
 <!-- ============================================================

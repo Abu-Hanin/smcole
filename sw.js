@@ -1,4 +1,4 @@
-const CACHE_NAME = 'smcole-v125'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
+const CACHE_NAME = 'smcole-v126'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
 const urlsToCache = [
   '/',
   '/index.html',
@@ -6,8 +6,8 @@ const urlsToCache = [
   '/app-icon-512.png',
   '/instapay-logo.png',
   '/app-27e63e410d.css',
-  '/app1-99cc969cde.js',
-  '/app2-aa25cedae0.js',
+  '/app1-a1abd344ac.js',
+  '/app2-66658ad08c.js',
   '/app3-916a783611.js',
   '/app4-3d0883e5e3.js',
   '/app5-13ebe74b16.js',
@@ -15,18 +15,28 @@ const urlsToCache = [
   '/pagesB-14f6f28117.js'
 ];
 const ICON = '/app-icon-192.png';
+// ملفات الشكل والأكواد (اسمها فيه بصمة — مابتتغيرش أبداً، أي تعديل = اسم جديد)
+const HASHED = /^\/(app\d*|pages[AB])-[0-9a-f]{10}\.(css|js)$/;
 
 // 1. التثبيت: تحميل الملفات الأساسية للتطبيق وتخطي الانتظار
 self.addEventListener('install', event => {
   self.skipWaiting(); // إجبار التحديث الجديد على العمل فوراً
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
+    // ملفات الشكل والأكواد الأول — كل ملف لوحده (ومحاولة تانية لو فشل)
+    // لو ملف شكل/كود ماتحملش → التحديث ده يفشل والنسخة القديمة تفضل شغالة كاملة (بدل صفحة بيضا أو من غير ألوان) ويتعاد بعدين
+    for (const u of urlsToCache.filter(u => u !== '/' && u !== '/index.html')) {
+      let ok = false;
+      for (let i = 0; i < 2 && !ok; i++) {
+        try { const r = await fetch(new Request(u, { cache: 'reload' })); if (r && r.ok) { await cache.put(u, r); ok = true; } } catch (e) {}
+      }
+      if (!ok && HASHED.test(u)) throw new Error('precache ' + u);
+    }
     // الصفحة الرئيسية: من السيرفر نفسه برابط فريد (مش من كاش Cloudflare ولا المتصفح) عشان الإصدار الجديد يتحفظ صح
     try {
       const r = await fetch('/?sw=' + Date.now(), { cache: 'reload', credentials: 'same-origin' });
       if (r && r.ok) { await cache.put('/', r.clone()); await cache.put('/index.html', r); }
     } catch (e) {}
-    try { await cache.addAll(urlsToCache.filter(u => u !== '/' && u !== '/index.html').map(u => new Request(u, { cache: 'reload' }))); } catch (e) {}
   })());
 });
 
@@ -71,6 +81,20 @@ self.addEventListener('fetch', event => {
   //    وفي نفس الوقت بنجيب النسخة الجديدة من النت في الخلفية ونحفظها (بتظهر من الفتحة الجاية)
   //    أول زيارة خالص (مفيش نسخة محفوظة) → من النت عادي
   const path = new URL(req.url).pathname;
+  // 🎨 ملفات الشكل والأكواد: من الجهاز على طول لو متحفظة (مابتتغيرش) — ولو مش موجودة من النت
+  //    (قبل كده لو النت وقع لحظة الفتح كانت بترجع الصفحة نفسها مكان ملف الألوان → الموقع يبان من غير ألوان أو أبيض)
+  if (HASHED.test(path)) {
+    event.respondWith(
+      caches.match(req).then(hit => hit || fetch(req).then(response => {
+        if (response && response.status === 200 && response.type === 'basic') {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(req, copy));
+        }
+        return response;
+      }))
+    );
+    return;
+  }
   if (req.mode === 'navigate' && (path === '/' || path === '/index.html')) {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_NAME);
@@ -100,7 +124,8 @@ self.addEventListener('fetch', event => {
       })
       .catch(() => {
         // في حالة انقطاع الإنترنت عن العميل، نستخدم النسخة المخزنة في الكاش
-        return caches.match(req).then(r => r || caches.match('/index.html'));
+        // الصفحة بس هي اللي ترجع للنسخة المحفوظة — أي ملف تاني مايتبدلش بالصفحة أبداً
+        return caches.match(req).then(r => r || (req.mode === 'navigate' ? caches.match('/index.html') : Response.error()));
       })
   );
 });

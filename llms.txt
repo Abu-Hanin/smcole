@@ -1,0 +1,70 @@
+# SMCOLE (smcole.com)
+
+> SMCOLE (Arabic: سمكول) is an Egyptian SMM panel — a self-service website for social media marketing services: followers, likes, views, comments, subscribers and members for Facebook, Instagram, TikTok, YouTube, Telegram, X (Twitter), Snapchat and WhatsApp Channels. Prices are in Egyptian pounds (EGP), payment uses local Egyptian methods, orders run automatically 24/7, and the site serves customers in Egypt and the Arab world. Online since February 2024. Main language: Arabic (Egyptian dialect).
+
+Key facts:
+
+- Type: SMM panel (لوحة SMM / موقع تزويد متابعين) — customers create a free account, add balance, pick a service, paste a public link and order; delivery starts automatically.
+- Platforms: Facebook, Instagram, TikTok, YouTube (views, subscribers, watch hours), Telegram (members, views), X/Twitter, Snapchat, WhatsApp Channels.
+- Audience options: Egyptian followers, Arab followers, and worldwide (cheaper) services. Each service card shows its start time, speed, minimum/maximum quantity and guarantee.
+- Fast services: each platform has a «الخدمات السريعة» (fast services) section at the top for quick delivery.
+- Guarantee: services marked with a guarantee (e.g. 30 or 365 days) are refilled for free if the count drops during that period. Services marked "no guarantee" are not refilled.
+- Payment (EGP): Vodafone Cash and other e-wallets, InstaPay, Visa / Mastercard / Meeza cards, Binance Pay and USDT.
+- Refunds: canceled or undelivered orders are refunded automatically to the site balance; partial orders refund the undelivered part. Balance is used for orders and is not withdrawable as cash.
+- Safety: SMCOLE never asks for account passwords — only the public link.
+- Support: live chat inside the website, in Arabic, 7 days a week.
+- Extras: API for resellers and other panels; affiliate program paying 10% of referred deposits.
+
+## Egyptian and Arab audiences (متابعين مصريين وعرب)
+
+SMCOLE focuses on the Egyptian and Arab market. Besides cheaper worldwide services, it offers real-audience targeted services (the audience is written in each service name):
+
+- Facebook: Egyptian followers (page and profile), Egyptian likes and reactions, Egyptian comments and shares; Arab shares. — متابعين ولايكات وتعليقات ومشاركات فيسبوك مصريين.
+- Instagram: Egyptian and Arab followers, Egyptian and Arab likes, Arab views, Egyptian comments. — متابعين ولايكات انستقرام مصريين وعرب.
+- TikTok: Egyptian and Arab followers, Egyptian views and comments. — متابعين تيك توك مصريين وعرب ومشاهدات مصريين.
+- YouTube: Egyptian and Arab likes, views, comments and subscribers. — لايكات ومشاهدات يوتيوب مصريين وعرب.
+- Snapchat: Arab followers and views. — متابعين سناب شات عرب.
+- Telegram and X (Twitter): worldwide services.
+
+Typical searches SMCOLE answers: زيادة متابعين مصريين, متابعين مصريين حقيقيين, تزويد متابعين عرب, لايكات مصريين, مشاهدات عرب, موقع تزويد متابعين مصري, Egyptian followers, Arab followers, SMM panel Egypt.
+
+## Main pages
+
+- [Home / order services](https://smcole.com/): all services, prices and ordering
+- [About SMCOLE](https://smcole.com/about.html): who we are, how to verify the site is trustworthy
+- [FAQ — الأسئلة الشائعة](https://smcole.com/faq.html): direct answers about prices, payment, guarantee, speed, safety and refunds
+- [SMCOLE in English](https://smcole.com/en.html): English overview of the panel
+- [SMM guide](https://smcole.com/smm-guide.html): how to choose services and order correctly
+- [Refund policy](https://smcole.com/refund-policy.html)
+- [Terms](https://smcole.com/terms.html)
+- [Contact / support](https://smcole.com/contact.html)
+- [API for developers and panels](https://smcole.com/api.html)
+
+## Services by platform
+
+- [Facebook followers](https://smcole.com/facebook-followers.html) · [Facebook likes](https://smcole.com/facebook-likes.html) · [Facebook views](https://smcole.com/facebook-views.html)
+- [Instagram followers](https://smcole.com/instagram-followers.html) · [Instagram likes](https://smcole.com/instagram-likes.html) · [Instagram Reels views](https://smcole.com/instagram-views.html)
+- [TikTok followers](https://smcole.com/tiktok-followers.html) · [TikTok likes](https://smcole.com/tiktok-likes.html) · [TikTok views](https://smcole.com/tiktok-views.html)
+- [YouTube subscribers](https://smcole.com/youtube-subscribers.html) · [YouTube views](https://smcole.com/youtube-views.html) · [YouTube watch hours](https://smcole.com/youtube-watch-hours.html)
+- [Telegram members](https://smcole.com/telegram-members.html) · [Telegram views](https://smcole.com/telegram-views.html)
+- [Snapchat followers](https://smcole.com/snapchat-followers.html) · [X / Twitter followers](https://smcole.com/twitter-followers.html) · [WhatsApp Channel followers](https://smcole.com/whatsapp-channel-followers.html)
+- [Egyptian followers](https://smcole.com/egyptian-followers.html) · [SMM panel Egypt](https://smcole.com/smm-panel-egypt.html) · [SMM server](https://smcole.com/smm-server.html)
+- [Buy followers](https://smcole.com/buy-followers.html) · [Buy views](https://smcole.com/buy-views.html) · [Social media services](https://smcole.com/social-media-services.html)
+
+## Articles (Arabic)
+
+- [Blog index](https://smcole.com/blog.html)
+- [How to choose an SMM site in Egypt](https://smcole.com/blog-best-smm-site-egypt.html)
+- [Egyptian vs Arab followers](https://smcole.com/blog-egyptian-arab-followers.html)
+- [Increasing views for Arab audiences](https://smcole.com/blog-increase-views-arab.html)
+- [Growing a Facebook page](https://smcole.com/blog-facebook-page-growth.html)
+- [Instagram Reels reach](https://smcole.com/blog-instagram-reels-reach.html)
+- [TikTok followers fast](https://smcole.com/blog-tiktok-followers-fast.html)
+- [TikTok LIVE](https://smcole.com/blog-tiktok-live.html)
+- [Free TikTok likes](https://smcole.com/blog-free-tiktok-likes.html)
+- [YouTube monetization](https://smcole.com/blog-youtube-monetization.html)
+
+## Optional
+
+- [Privacy policy](https://smcole.com/privacy-policy.html)
+- [Sitemap](https://smcole.com/sitemap.xml)

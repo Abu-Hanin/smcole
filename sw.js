@@ -1,4 +1,4 @@
-const CACHE_NAME = 'smcole-v137'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
+const CACHE_NAME = 'smcole-v138'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
 const urlsToCache = [
   '/',
   '/index.html',
@@ -7,14 +7,14 @@ const urlsToCache = [
   '/app-icon-320.webp',
   '/icon-160.webp',
   '/instapay-logo.webp',
-  '/app-b9cba90f90.css',
-  '/app1-a9d8c81d78.js',
-  '/app2-6748d6db3c.js',
-  '/app3-bbf18ab76f.js',
+  '/app-d389828d18.css',
+  '/app1-2fb8fd5cb9.js',
+  '/app2-26c70c16b9.js',
+  '/app3-e05c433e11.js',
   '/app4-3d0883e5e3.js',
   '/app5-6b27684920.js',
   '/pagesA-affe5c189b.js',
-  '/pagesB-e880807f21.js'
+  '/pagesB-2399f63063.js'
 ];
 const ICON = '/app-icon-192.png';
 // ملفات الشكل والأكواد (اسمها فيه بصمة — مابتتغيرش أبداً، أي تعديل = اسم جديد)

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'smcole-v143'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
+const CACHE_NAME = 'smcole-v144'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
 const urlsToCache = [
   '/',
   '/index.html',
@@ -6,14 +6,14 @@ const urlsToCache = [
   '/app-icon-160.webp',
   '/app-icon-320.webp',
   '/icon-160.webp',
-  '/app-f28de0f142.css',
-  '/app1-5f9bb2e126.js',
-  '/app2-0342211404.js',
-  '/app3-42898886ab.js',
+  '/app-bfc0619d25.css',
+  '/app1-fed8f2d9e0.js',
+  '/app2-03aa70f92f.js',
+  '/app3-b397e8487e.js',
   '/app4-3d0883e5e3.js',
   '/app5-a726188410.js',
   '/pagesA-b3954b1396.js',
-  '/pagesB-df39c2ea69.js'
+  '/pagesB-f59ff261ac.js'
 ];
 const ICON = '/app-icon-192.png';
 // ملفات الشكل والأكواد (اسمها فيه بصمة — مابتتغيرش أبداً، أي تعديل = اسم جديد)

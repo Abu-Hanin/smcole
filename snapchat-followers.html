@@ -64,7 +64,7 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 <link rel="preconnect" href="https://bqiryyoanqleobzlztbl.supabase.co" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link rel="stylesheet" href="/app-f28de0f142.css">
+<link rel="stylesheet" href="/app-bfc0619d25.css">
 <style>
 .lp-svcs { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 26px; }
 .lp-svc { display: flex; align-items: center; gap: 12px; flex: 1 1 300px; max-width: 390px; padding: 16px 18px; border-radius: 20px; text-align: right; cursor: pointer; font-family: inherit; background: linear-gradient(160deg, rgba(26,18,51,0.9), rgba(13,8,32,0.9)); border: 1px solid var(--line); color: #fff; font-size: 1rem; transition: border-color .3s, box-shadow .3s, transform .2s; }
@@ -243,6 +243,8 @@ if (!sfxOn()) return;
 tone(2093, 0, 0.12, 0.09, 'triangle'); tone(2637, 0.07, 0.18, 0.08, 'triangle');
 tone(523.25, 0.2, 0.45, 0.13); tone(659.25, 0.28, 0.45, 0.13); tone(783.99, 0.36, 0.5, 0.13); tone(1046.5, 0.46, 0.8, 0.12);
 }
+// 📋 تم النسخ: نقرتين صغيرين
+function copy() { if (!sfxOn()) return; tone(1318.5, 0, 0.1, 0.13); tone(1975.5, 0.075, 0.2, 0.12); }
 // 🤍 صلوا على النبي — ملف صوت salawat.wav (لو موجود) وإلا صوت عربي من الجهاز
 let fileOk = null, speaking = false;
 async function hasFile() {
@@ -290,7 +292,7 @@ if (ok) { try { sessionStorage.setItem('smcole_sal_played', '1'); } catch (e) {}
 const realGesture = () => !navigator.userActivation || navigator.userActivation.isActive;
 ['pointerup', 'keyup', 'touchend', 'click'].forEach(ev => window.addEventListener(ev, () => { if (!realGesture()) return; ac(); first(); }, { passive: true }));
 window.addEventListener('load', () => { setTimeout(first, 600); try { speechSynthesis.getVoices(); } catch (e) {} });
-return { purchase, payment, salawat, setSfx: (on) => { try { localStorage.setItem('smcole_sfx', on ? 'on' : 'off'); } catch (e) {} },
+return { purchase, payment, copy, salawat, setSfx: (on) => { try { localStorage.setItem('smcole_sfx', on ? 'on' : 'off'); } catch (e) {} },
 setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : 'off'); } catch (e) {} }, sfxOn, salOn };
 })();
 </script>
@@ -705,14 +707,14 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div id="sectionsContainer"></div>
 </div>
 </div>
-<script src="/pagesB-df39c2ea69.js"></script>
+<script src="/pagesB-f59ff261ac.js"></script>
 <script src="/lib-supabase.min.js"></script>
 <script>window.supabase || document.write('<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
 <script>window.supabase || document.write('<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
-<script src="/app1-5f9bb2e126.js"></script>
+<script src="/app1-fed8f2d9e0.js"></script>
 
-<script src="/app2-0342211404.js"></script>
-<script src="/app3-42898886ab.js"></script>
+<script src="/app2-03aa70f92f.js"></script>
+<script src="/app3-b397e8487e.js"></script>
 
 <!-- ============================================================
      بطايق الخدمات 3D — Three.js CSS3DRenderer

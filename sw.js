@@ -1,4 +1,4 @@
-const CACHE_NAME = 'smcole-v144'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
+const CACHE_NAME = 'smcole-v145'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
 const urlsToCache = [
   '/',
   '/index.html',
@@ -6,10 +6,10 @@ const urlsToCache = [
   '/app-icon-160.webp',
   '/app-icon-320.webp',
   '/icon-160.webp',
-  '/app-bfc0619d25.css',
-  '/app1-fed8f2d9e0.js',
-  '/app2-03aa70f92f.js',
-  '/app3-b397e8487e.js',
+  '/app-d1f9bd15a7.css',
+  '/app1-6fd728e12d.js',
+  '/app2-66b55bd6b5.js',
+  '/app3-5580fabe33.js',
   '/app4-3d0883e5e3.js',
   '/app5-a726188410.js',
   '/pagesA-b3954b1396.js',

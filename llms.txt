@@ -33,7 +33,7 @@ Typical searches SMCOLE answers: زيادة متابعين مصريين, متا�
 - [Home / order services](https://smcole.com/): all services, prices and ordering
 - [About SMCOLE](https://smcole.com/about.html): who we are, how to verify the site is trustworthy
 - [FAQ — الأسئلة الشائعة](https://smcole.com/faq.html): direct answers about prices, payment, guarantee, speed, safety and refunds
-- [SMCOLE in English](https://smcole.com/en.html): English overview of the panel
+- [SMCOLE in English](https://smcole.com/en/): full English version of the panel (services, prices, payment methods, guides); every page has an English copy under /en/
 - [SMM guide](https://smcole.com/smm-guide.html): how to choose services and order correctly
 - [Refund policy](https://smcole.com/refund-policy.html)
 - [Terms](https://smcole.com/terms.html)

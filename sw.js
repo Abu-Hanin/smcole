@@ -1,4 +1,4 @@
-const CACHE_NAME = 'smcole-v145'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
+const CACHE_NAME = 'smcole-v146'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
 const urlsToCache = [
   '/',
   '/index.html',
@@ -6,18 +6,28 @@ const urlsToCache = [
   '/app-icon-160.webp',
   '/app-icon-320.webp',
   '/icon-160.webp',
-  '/app-d1f9bd15a7.css',
-  '/app1-6fd728e12d.js',
-  '/app2-66b55bd6b5.js',
+  '/app-5bd704a962.css',
+  '/app1-f8eadca7c4.js',
+  '/app2-44805c615f.js',
   '/app3-5580fabe33.js',
   '/app4-3d0883e5e3.js',
-  '/app5-a726188410.js',
+  '/app5-b2795f4d41.js',
   '/pagesA-b3954b1396.js',
   '/pagesB-f59ff261ac.js'
 ];
 const ICON = '/app-icon-192.png';
 // ملفات الشكل والأكواد (اسمها فيه بصمة — مابتتغيرش أبداً، أي تعديل = اسم جديد)
-const HASHED = /^\/(app\d*|pages[AB])-[0-9a-f]{10}\.(css|js)$/;
+const HASHED = /^\/(app\d*|pages[AB]|en[AB\d]?)-[0-9a-f]{10}\.(css|js)$/;
+// 🌍 ملف ترجمة النسخة الإنجليزي (بيتكتب وقت البناء) — للإشعارات عند العميل اللي مختار إنجليزي بس
+const EN_JS = '/en-09e99edb9b.js';
+async function enTr() {
+  try {
+    if (!EN_JS || !(await caches.has('sm-lang')) || !(await caches.match('/__lang', { cacheName: 'sm-lang' }))) return null;
+    const r = (await caches.match(EN_JS)) || (await fetch(EN_JS));
+    const src = (await r.text()).split('/*rt*/')[0];
+    return new Function(src + ';return smMakeTr(DATA.p, smSvc).tr;')();
+  } catch (e) { return null; }
+}
 
 // 1. التثبيت: تحميل الملفات الأساسية للتطبيق وتخطي الانتظار
 self.addEventListener('install', event => {
@@ -48,7 +58,7 @@ self.addEventListener('activate', event => {
     caches.keys().then(cacheNames => {
       return Promise.all(
         cacheNames.map(cache => {
-          if (cache !== CACHE_NAME) {
+          if (cache !== CACHE_NAME && cache !== 'sm-lang') {
             return caches.delete(cache); // مسح النسخ القديمة
           }
         })
@@ -126,7 +136,7 @@ self.addEventListener('fetch', event => {
       .catch(() => {
         // في حالة انقطاع الإنترنت عن العميل، نستخدم النسخة المخزنة في الكاش
         // الصفحة بس هي اللي ترجع للنسخة المحفوظة — أي ملف تاني مايتبدلش بالصفحة أبداً
-        return caches.match(req).then(r => r || (req.mode === 'navigate' ? caches.match('/index.html') : Response.error()));
+        return caches.match(req).then(r => r || (req.mode === 'navigate' ? (path.indexOf('/en/') === 0 ? caches.match('/en/').then(x => x || caches.match('/index.html')) : caches.match('/index.html')) : Response.error()));
       })
   );
 });
@@ -142,19 +152,19 @@ self.addEventListener('push', event => {
   const link = data.link || '';
   // كل إشعار لوحده في كارت منفصل (مش بيتجمعوا ولا واحد بيمسح التاني)
   const isChat = link === 'support';
-  event.waitUntil(
-    self.registration.showNotification(title, {
-      body: data.body || '',
+  event.waitUntil(enTr().then(tr =>
+    self.registration.showNotification(tr ? tr(title) : title, {
+      body: tr ? tr(data.body || '') : (data.body || ''),
       icon: ICON,
       badge: ICON,
       tag: 'smcole-' + (data.id || '') + '-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7),
       data: { link: link },
-      dir: 'rtl',
-      lang: 'ar',
+      dir: tr ? 'ltr' : 'rtl',
+      lang: tr ? 'en' : 'ar',
       vibrate: isChat ? [80, 40, 80, 40, 80] : [120, 60, 120],
       timestamp: Date.now()
     })
-  );
+  ));
 });
 
 // 5. الضغط على إشعار الجهاز: يفتح الموقع (أو يرجع له) على الصفحة المطلوبة

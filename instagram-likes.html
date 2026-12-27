@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
+<script>/*sm-lang*/try{if(/^(https?:\/\/((www|m|search|gemini|[a-z]+\.search)\.)?(google|bing|yahoo|duckduckgo|yandex|ecosia|startpage|qwant|chatgpt|perplexity)\.[a-z.]+(\/|$)|android-app:\/\/com\.google\.android\.googlequicksearchbox)/.test(document.referrer))sessionStorage.setItem('sm_lang','ar');if((sessionStorage.getItem('sm_lang')||localStorage.getItem('sm_lang'))==='en')location.replace('/en'+location.pathname+location.search+location.hash)}catch(e){}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang-sw');if(!a)return;try{sessionStorage.setItem('sm_lang','en');localStorage.setItem('sm_lang','en')}catch(x){}a.href=a.getAttribute('href').split(/[?#]/)[0]+location.search+location.hash},true)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
@@ -13,6 +14,9 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="googlebot" content="index, follow">
 <link rel="canonical" href="https://smcole.com/instagram-likes.html">
+<link rel="alternate" hreflang="ar" href="https://smcole.com/instagram-likes.html">
+<link rel="alternate" hreflang="en" href="https://smcole.com/en/instagram-likes.html">
+<link rel="alternate" hreflang="x-default" href="https://smcole.com/instagram-likes.html">
 <meta name="geo.region" content="EG">
 <meta name="geo.placename" content="Egypt">
 <meta name="application-name" content="SMCOLE">
@@ -64,7 +68,7 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 <link rel="preconnect" href="https://bqiryyoanqleobzlztbl.supabase.co" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link rel="stylesheet" href="/app-d1f9bd15a7.css">
+<link rel="stylesheet" href="/app-5bd704a962.css">
 <style>
 .lp-svcs { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 26px; }
 .lp-svc { display: flex; align-items: center; gap: 12px; flex: 1 1 300px; max-width: 390px; padding: 16px 18px; border-radius: 20px; text-align: right; cursor: pointer; font-family: inherit; background: linear-gradient(160deg, rgba(26,18,51,0.9), rgba(13,8,32,0.9)); border: 1px solid var(--line); color: #fff; font-size: 1rem; transition: border-color .3s, box-shadow .3s, transform .2s; }
@@ -304,7 +308,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div class="sm-topbar-actions">
 <button type="button" class="sm-top-login guest-only" data-auth-open="login" aria-label="تسجيل الدخول"><i class="fas fa-right-to-bracket"></i><span> تسجيل الدخول</span></button>
 <button type="button" class="sm-top-cta guest-only" data-auth-open="register" aria-label="إنشاء حساب"><i class="fas fa-user-plus"></i><span> إنشاء حساب</span></button>
-<button type="button" class="sm-top-cta user-only" id="topServicesBtn" aria-label="اطلب الآن"><i class="fas fa-rocket"></i><span> اطلب الآن</span></button>
+<a class="sm-top-cta lang-sw" id="langSwitch" href="/en/instagram-likes.html" hreflang="en" lang="en" aria-label="English"><i class="fas fa-globe"></i><span> English</span><b>EN</b></a>
 <button type="button" class="share-btn" id="shareSiteBtn" aria-label="مشاركة الموقع" title="مشاركة الموقع"><i class="fas fa-share-nodes"></i></button>
 <button type="button" class="notif-bell user-only" id="notifBellBtn" aria-label="الإشعارات"><i class="fas fa-bell"></i><span class="notif-badge" id="notifBadge"></span></button>
 <div class="currency-circle" id="currencyCircle"><i class="fas fa-coins"></i></div>
@@ -564,6 +568,10 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <span class="pc3-logo"><img data-pay-logo="redot" alt="RedotPay" hidden><i class="fas fa-credit-card"></i></span>
 <b>ريدوت باي</b><small>Redotpay ID</small><em><i class="fas fa-globe"></i> عالمي</em>
 </button>
+<button type="button" class="pay-card3d" data-goto="payment" style="--c1:#2563EB;--c2:#1A1F71">
+<span class="pc3-logo ipa-logo"><svg viewBox="-2.4 -2.4 28.8 28.8" role="img" aria-label="Visa"><path fill="#1A1F71" d="M9.112 8.262L5.97 15.758H3.92L2.374 9.775c-.094-.368-.175-.503-.461-.658C1.447 8.864.677 8.627 0 8.479l.046-.217h3.3a.904.904 0 01.894.764l.817 4.338 2.018-5.102zm8.033 5.049c.008-1.979-2.736-2.088-2.717-2.972.006-.269.262-.555.822-.628a3.66 3.66 0 011.913.336l.34-1.59a5.207 5.207 0 00-1.814-.333c-1.917 0-3.266 1.02-3.278 2.479-.012 1.079.963 1.68 1.698 2.04.756.367 1.01.603 1.006.931-.005.504-.602.725-1.16.734-.975.015-1.54-.263-1.992-.473l-.351 1.642c.453.208 1.289.39 2.156.398 2.037 0 3.37-1.006 3.377-2.564m5.061 2.447H24l-1.565-7.496h-1.656a.883.883 0 00-.826.55l-2.909 6.946h2.036l.405-1.12h2.488zm-2.163-2.656l1.02-2.815.588 2.815zm-8.16-4.84l-1.603 7.496H8.34l1.605-7.496z"/></svg></span>
+<b>فيزا / ماستركارد</b><small>ادفع بالكارت البنكي</small><em><i class="fas fa-lock"></i> دفع آمن</em>
+</button>
 </div>
 </section>
 
@@ -715,9 +723,9 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <script src="/lib-supabase.min.js"></script>
 <script>window.supabase || document.write('<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
 <script>window.supabase || document.write('<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
-<script src="/app1-6fd728e12d.js"></script>
+<script src="/app1-f8eadca7c4.js"></script>
 
-<script src="/app2-66b55bd6b5.js"></script>
+<script src="/app2-44805c615f.js"></script>
 <script src="/app3-5580fabe33.js"></script>
 
 <!-- ============================================================
@@ -730,7 +738,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <!-- ============================================================
      الصفحة الرئيسية: Three.js (هيرو + بطاقات 3D + تايم لاين 3D)
      ============================================================ -->
-<script src="/app5-a726188410.js"></script>
+<script src="/app5-b2795f4d41.js"></script>
 <script>document.querySelectorAll('[data-lp-go]').forEach(function (b) { b.addEventListener('click', function () { var g = b.getAttribute('data-lp-go'); if (g && g.charAt(0) === '#') { document.getElementById(g.slice(1)).click(); return; } if (window.goToPlatform) window.goToPlatform(g || window.__LP.platform); }); });</script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<script>/*sm-lang*/try{sessionStorage.setItem('sm_lang','en')}catch(e){}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang-sw');if(!a)return;try{sessionStorage.setItem('sm_lang','ar');localStorage.setItem('sm_lang','ar');if(window.caches)caches.delete('sm-lang')}catch(x){}a.href=a.getAttribute('href').split(/[?#]/)[0]+location.search+location.hash},true)</script>
+<script>/*sm-lang*/try{sessionStorage.setItem('sm_lang','en')}catch(e){}(function(){var C='en',L=[["ar","AR","العربية"],["en","EN","English"]],m,b;function shut(){if(m)m.classList.remove('open');if(b)b.setAttribute('aria-expanded','false')}function url(l){var x=document.querySelector('link[rel="alternate"][hreflang="'+l+'"]');return(x?new URL(x.href).pathname:l==='ar'?'/':'/'+l+'/')+location.search+location.hash}function make(){m=document.createElement('div');m.className='lang-menu';m.setAttribute('data-noen','');L.forEach(function(x){var a=document.createElement('a'),i=document.createElement('i');a.setAttribute('data-l',x[0]);a.lang=x[0];a.href=url(x[0]);if(x[0]===C)a.className='on';i.textContent=x[1];a.appendChild(i);a.appendChild(document.createTextNode(x[2]));m.appendChild(a)});document.body.appendChild(m)}function out(e){var t=e.target;if(m&&t.closest&&!t.closest('.lang-menu,.lang-sw'))shut()}document.addEventListener('pointerdown',out,true);document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()});document.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;var s=t.closest('.lang-sw'),o=t.closest('.lang-menu a');if(s){e.preventDefault();b=s;if(!m)make();var on=m.classList.toggle('open');s.setAttribute('aria-expanded',on?'true':'false');return}if(o){e.preventDefault();var l=o.getAttribute('data-l');shut();if(l===C)return;try{sessionStorage.setItem('sm_lang',l);localStorage.setItem('sm_lang',l);if(l==='ar'&&window.caches)caches.delete('sm-lang')}catch(x){}location.href=url(l);return}out(e)},true)})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
@@ -68,7 +68,7 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 <link rel="preconnect" href="https://bqiryyoanqleobzlztbl.supabase.co" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link rel="stylesheet" href="/en-3ec72a76a4.css">
+<link rel="stylesheet" href="/en-39b7f3e72d.css">
 <style>
 .lp-svcs { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 26px; }
 .lp-svc { display: flex; align-items: center; gap: 12px; flex: 1 1 300px; max-width: 390px; padding: 16px 18px; border-radius: 20px; text-align: left; cursor: pointer; font-family: inherit; background: linear-gradient(160deg, rgba(26,18,51,0.9), rgba(13,8,32,0.9)); border: 1px solid var(--line); color: #fff; font-size: 1rem; transition: border-color .3s, box-shadow .3s, transform .2s; }
@@ -105,7 +105,7 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 .home-cta .lp-cta-p { color: #E9E4FF; margin-bottom: 20px; }
 </style>
 <script>window.__LP = {"platform":"tiktok","cards":[{"id":"tiktok","name":"Moroccan followers","items":"TikTok followers from Morocco","color":"#FE2C55","c2":"#25F4EE","glyph":"","fs":46},{"id":"youtube","name":"YouTube likes","items":"From Morocco","color":"#FF0000","c2":"#7A0000","glyph":"","fs":46},{"id":"youtube","name":"YouTube Views","items":"From Arab accounts","color":"#FF3B3B","c2":"#7C3AED","glyph":"","fs":46},{"id":"instagram","name":"Instagram followers","items":"Arab followers","color":"#E1306C","c2":"#833AB4","glyph":"","fs":46},{"id":"facebook","name":"Facebook shares","items":"From Arab accounts","color":"#1877F2","c2":"#0B3D91","glyph":"","fs":46},{"id":"youtube","name":"YouTube comments","items":"Custom Arabic comments","color":"#FF0000","c2":"#B45309","glyph":"","fs":46},{"id":"instagram","name":"Instagram Likes","items":"Arab likes","color":"#F77737","c2":"#E1306C","glyph":"","fs":46},{"id":"tiktok","name":"TikTok reposts","items":"From Arab accounts","color":"#25F4EE","c2":"#FE2C55","glyph":"","fs":46},{"id":"instagram","name":"Instagram views","items":"From Arab accounts","color":"#C13584","c2":"#5B21B6","glyph":"","fs":46}]};</script>
-<script src="/en-09e99edb9b.js"></script>
+<script src="/en-5d91b001a0.js"></script>
 </head>
 <body class="is-guest">
 <script>
@@ -309,7 +309,8 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div class="sm-topbar-actions">
 <button type="button" class="sm-top-login guest-only" data-auth-open="login" aria-label="Log in"><i class="fas fa-right-to-bracket"></i><span> Log in</span></button>
 <button type="button" class="sm-top-cta guest-only" data-auth-open="register" aria-label="Sign up"><i class="fas fa-user-plus"></i><span> Sign up</span></button>
-<a class="sm-top-cta lang-sw" id="langSwitch" href="/morocco-followers.html" hreflang="ar" lang="ar" aria-label="العربية"><i class="fas fa-globe"></i><span> العربية</span><b>ع</b></a>
+<button type="button" class="sm-top-cta user-only" id="topServicesBtn" aria-label="Order now"><i class="fas fa-rocket"></i><span> Order now</span></button>
+<a class="sm-top-cta lang-sw" id="langSwitch" href="/morocco-followers.html" hreflang="ar" lang="ar" aria-label="العربية"><i class="fas fa-globe"></i><span> العربية</span><b>AR</b></a>
 <button type="button" class="share-btn" id="shareSiteBtn" aria-label="Share the website" title="Share the website"><i class="fas fa-share-nodes"></i></button>
 <button type="button" class="notif-bell user-only" id="notifBellBtn" aria-label="Notifications"><i class="fas fa-bell"></i><span class="notif-badge" id="notifBadge"></span></button>
 <div class="currency-circle" id="currencyCircle"><i class="fas fa-coins"></i></div>
@@ -416,7 +417,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <span class="fab-tip">Need help? Talk to us</span>
 </button>
 
-<script src="/enA-948eb77f9f.js"></script>
+<script src="/enA-4d11b6c4ba.js"></script>
 
 <!-- ============ HOME (LANDING) ============ -->
 <main class="sm-home" id="mainContent">
@@ -729,14 +730,14 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div id="sectionsContainer"></div>
 </div>
 </div>
-<script src="/enB-f7aa91d1f4.js"></script>
+<script src="/enB-14d3a586b9.js"></script>
 <script src="/lib-supabase.min.js"></script>
 <script>window.supabase || document.write('<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
 <script>window.supabase || document.write('<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
-<script src="/app1-f8eadca7c4.js"></script>
+<script src="/app1-eefbf33513.js"></script>
 
-<script src="/en2-f085d56aec.js"></script>
-<script src="/en3-3c7ca23b83.js"></script>
+<script src="/en2-91b263b052.js"></script>
+<script src="/en3-f0cd45cfd8.js"></script>
 
 
 <script src="/en4-c946eedea5.js"></script>

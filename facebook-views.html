@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<script>/*sm-lang*/try{if(/^(https?:\/\/((www|m|search|gemini|[a-z]+\.search)\.)?(google|bing|yahoo|duckduckgo|yandex|ecosia|startpage|qwant|chatgpt|perplexity)\.[a-z.]+(\/|$)|android-app:\/\/com\.google\.android\.googlequicksearchbox)/.test(document.referrer))sessionStorage.setItem('sm_lang','ar');if((sessionStorage.getItem('sm_lang')||localStorage.getItem('sm_lang'))==='en')location.replace('/en'+location.pathname+location.search+location.hash)}catch(e){}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang-sw');if(!a)return;try{sessionStorage.setItem('sm_lang','en');localStorage.setItem('sm_lang','en')}catch(x){}a.href=a.getAttribute('href').split(/[?#]/)[0]+location.search+location.hash},true)</script>
+<script>/*sm-lang*/try{if(/^(https?:\/\/((www|m|search|gemini|[a-z]+\.search)\.)?(google|bing|yahoo|duckduckgo|yandex|ecosia|startpage|qwant|chatgpt|perplexity)\.[a-z.]+(\/|$)|android-app:\/\/com\.google\.android\.googlequicksearchbox)/.test(document.referrer))sessionStorage.setItem('sm_lang','ar');if((sessionStorage.getItem('sm_lang')||localStorage.getItem('sm_lang'))==='en')location.replace('/en'+location.pathname+location.search+location.hash)}catch(e){}(function(){var C='ar',L=[["ar","AR","العربية"],["en","EN","English"]],m,b;function shut(){if(m)m.classList.remove('open');if(b)b.setAttribute('aria-expanded','false')}function url(l){var x=document.querySelector('link[rel="alternate"][hreflang="'+l+'"]');return(x?new URL(x.href).pathname:l==='ar'?'/':'/'+l+'/')+location.search+location.hash}function make(){m=document.createElement('div');m.className='lang-menu';m.setAttribute('data-noen','');L.forEach(function(x){var a=document.createElement('a'),i=document.createElement('i');a.setAttribute('data-l',x[0]);a.lang=x[0];a.href=url(x[0]);if(x[0]===C)a.className='on';i.textContent=x[1];a.appendChild(i);a.appendChild(document.createTextNode(x[2]));m.appendChild(a)});document.body.appendChild(m)}function out(e){var t=e.target;if(m&&t.closest&&!t.closest('.lang-menu,.lang-sw'))shut()}document.addEventListener('pointerdown',out,true);document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()});document.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;var s=t.closest('.lang-sw'),o=t.closest('.lang-menu a');if(s){e.preventDefault();b=s;if(!m)make();var on=m.classList.toggle('open');s.setAttribute('aria-expanded',on?'true':'false');return}if(o){e.preventDefault();var l=o.getAttribute('data-l');shut();if(l===C)return;try{sessionStorage.setItem('sm_lang',l);localStorage.setItem('sm_lang',l);if(l==='ar'&&window.caches)caches.delete('sm-lang')}catch(x){}location.href=url(l);return}out(e)},true)})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
@@ -68,7 +68,7 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 <link rel="preconnect" href="https://bqiryyoanqleobzlztbl.supabase.co" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link rel="stylesheet" href="/app-5bd704a962.css">
+<link rel="stylesheet" href="/app-a7b796042b.css">
 <style>
 .lp-svcs { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 26px; }
 .lp-svc { display: flex; align-items: center; gap: 12px; flex: 1 1 300px; max-width: 390px; padding: 16px 18px; border-radius: 20px; text-align: right; cursor: pointer; font-family: inherit; background: linear-gradient(160deg, rgba(26,18,51,0.9), rgba(13,8,32,0.9)); border: 1px solid var(--line); color: #fff; font-size: 1rem; transition: border-color .3s, box-shadow .3s, transform .2s; }
@@ -308,6 +308,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div class="sm-topbar-actions">
 <button type="button" class="sm-top-login guest-only" data-auth-open="login" aria-label="تسجيل الدخول"><i class="fas fa-right-to-bracket"></i><span> تسجيل الدخول</span></button>
 <button type="button" class="sm-top-cta guest-only" data-auth-open="register" aria-label="إنشاء حساب"><i class="fas fa-user-plus"></i><span> إنشاء حساب</span></button>
+<button type="button" class="sm-top-cta user-only" id="topServicesBtn" aria-label="اطلب الآن"><i class="fas fa-rocket"></i><span> اطلب الآن</span></button>
 <a class="sm-top-cta lang-sw" id="langSwitch" href="/en/facebook-views.html" hreflang="en" lang="en" aria-label="English"><i class="fas fa-globe"></i><span> English</span><b>EN</b></a>
 <button type="button" class="share-btn" id="shareSiteBtn" aria-label="مشاركة الموقع" title="مشاركة الموقع"><i class="fas fa-share-nodes"></i></button>
 <button type="button" class="notif-bell user-only" id="notifBellBtn" aria-label="الإشعارات"><i class="fas fa-bell"></i><span class="notif-badge" id="notifBadge"></span></button>
@@ -415,7 +416,7 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <span class="fab-tip">محتاج مساعدة؟ كلّمنا</span>
 </button>
 
-<script src="/pagesA-b3954b1396.js"></script>
+<script src="/pagesA-b18318f5d8.js"></script>
 
 <!-- ============ HOME (LANDING) ============ -->
 <main class="sm-home" id="mainContent">
@@ -718,14 +719,14 @@ setSalawat: (on) => { try { localStorage.setItem('smcole_salawat', on ? 'on' : '
 <div id="sectionsContainer"></div>
 </div>
 </div>
-<script src="/pagesB-f59ff261ac.js"></script>
+<script src="/pagesB-3473559f35.js"></script>
 <script src="/lib-supabase.min.js"></script>
 <script>window.supabase || document.write('<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
 <script>window.supabase || document.write('<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"><\/script>');</script>
-<script src="/app1-f8eadca7c4.js"></script>
+<script src="/app1-eefbf33513.js"></script>
 
-<script src="/app2-44805c615f.js"></script>
-<script src="/app3-5580fabe33.js"></script>
+<script src="/app2-cb04606840.js"></script>
+<script src="/app3-58403c5b55.js"></script>
 
 <!-- ============================================================
      بطايق الخدمات 3D — Three.js CSS3DRenderer

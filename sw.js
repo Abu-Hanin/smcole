@@ -1,4 +1,4 @@
-const CACHE_NAME = 'smcole-v146'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
+const CACHE_NAME = 'smcole-v147'; // تم تغيير الإصدار لمسح الكاش القديم من أجهزة المستخدمين
 const urlsToCache = [
   '/',
   '/index.html',
@@ -6,20 +6,20 @@ const urlsToCache = [
   '/app-icon-160.webp',
   '/app-icon-320.webp',
   '/icon-160.webp',
-  '/app-5bd704a962.css',
-  '/app1-f8eadca7c4.js',
-  '/app2-44805c615f.js',
-  '/app3-5580fabe33.js',
+  '/app-a7b796042b.css',
+  '/app1-eefbf33513.js',
+  '/app2-cb04606840.js',
+  '/app3-58403c5b55.js',
   '/app4-3d0883e5e3.js',
   '/app5-b2795f4d41.js',
-  '/pagesA-b3954b1396.js',
-  '/pagesB-f59ff261ac.js'
+  '/pagesA-b18318f5d8.js',
+  '/pagesB-3473559f35.js'
 ];
 const ICON = '/app-icon-192.png';
 // ملفات الشكل والأكواد (اسمها فيه بصمة — مابتتغيرش أبداً، أي تعديل = اسم جديد)
 const HASHED = /^\/(app\d*|pages[AB]|en[AB\d]?)-[0-9a-f]{10}\.(css|js)$/;
 // 🌍 ملف ترجمة النسخة الإنجليزي (بيتكتب وقت البناء) — للإشعارات عند العميل اللي مختار إنجليزي بس
-const EN_JS = '/en-09e99edb9b.js';
+const EN_JS = '/en-5d91b001a0.js';
 async function enTr() {
   try {
     if (!EN_JS || !(await caches.has('sm-lang')) || !(await caches.match('/__lang', { cacheName: 'sm-lang' }))) return null;
